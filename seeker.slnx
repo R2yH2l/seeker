@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="seeker/seeker.vcxproj" Id="0de021a7-d50e-47b9-b64b-b21505918e5f" />
+</Solution>
